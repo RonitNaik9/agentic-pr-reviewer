@@ -1,4 +1,4 @@
-# 🤖 Autonomous Agentic PR Reviewer
+# Autonomous Agentic PR Reviewer
 
 An asynchronous, distributed, event-driven code analysis engine that automates GitHub Pull Request reviews using a multi-agent LLM orchestration pipeline with self-correction routing.
 
